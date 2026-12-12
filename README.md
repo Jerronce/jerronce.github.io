@@ -53,3 +53,8 @@ Interested in working together? Find my contact information on the portfolio web
 
 ---
 *Built with ❤️ by Jeremiah Adedurin*
+
+
+## Corporate contact
+
+Prae Technologies: https://praetechnologies.online. Customer support: support@praetechnologies.online. Product correspondence: mexty@praetechnologies.online. The previous Firebase product addresses remain supported aliases.
