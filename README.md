@@ -4,7 +4,7 @@
 Visit: [jerronce.github.io](https://jerronce.github.io)
 
 ## 👨‍💻 About This Project
-Jeremiah (Jerry) Adedurin is a Bachelor of Science (B.Sc.) in Computer Science graduate, Magna Cum Laude (High Honors), of University of the People, Founder of Prae Technologies, AI Engineer, Software Engineer, and Product Builder developing AI-powered software products for a global audience.
+Jeremiah (Jerry) Adedurin is a Bachelor of Science (B.Sc.) in Computer Science graduate, Magna Cum Laude (High Honors), of University of the People, Founder of Prae Autonomous Systems, AI Engineer, Software Engineer, and Product Builder developing AI-powered software products for a global audience.
 
 This is my **professional developer portfolio website** showcasing my skills, projects, and experience in web development. Built with modern web technologies, this portfolio demonstrates my ability to create clean, responsive, and user-friendly interfaces.
 
@@ -17,7 +17,7 @@ This is my **professional developer portfolio website** showcasing my skills, pr
 
 ## Media Features & Recognition
 
-The portfolio links to the original BusinessDay Nigeria feature (23 October 2026) and University of the People Student Stories profile. Historical publisher headlines are preserved alongside my current graduate identity. These links do not imply endorsement of Prae Technologies or its products.
+The portfolio links to the original BusinessDay Nigeria feature (23 October 2026) and University of the People Student Stories profile. Historical publisher headlines are preserved alongside my current graduate identity. These links do not imply endorsement of Prae Autonomous Systems or its products.
 
 - [BusinessDay feature](https://businessday.ng/news/article/stroke-survivor-resumes-computer-science-degree-through-uopeople/)
 - [University of the People student story](https://www.uopeople.edu/student-experience/student-life/student-stories/jeremiah-a-uopeople-student-stories/)
@@ -57,4 +57,4 @@ Interested in working together? Find my contact information on the portfolio web
 
 ## Corporate contact
 
-Prae Technologies: https://praetechnologies.online. Customer support: support@praetechnologies.online. Product correspondence: mexty@praetechnologies.online. The previous Firebase product addresses remain supported aliases.
+Prae Autonomous Systems: https://praetechnologies.online. Customer support: support@praetechnologies.online. Product correspondence: mexty@praetechnologies.online. The previous Firebase product addresses remain supported aliases.

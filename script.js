@@ -1,7 +1,7 @@
 const projects = [
   {
     title: "PraeHire (Live AI App)",
-    description: "An AI-powered CV tailor and job application automation platform. Built by Prae Technologies.",
+    description: "An AI-powered CV tailor and job application automation platform. Built by Prae Autonomous Systems.",
     videoLink: "assets/PraeHire.mp4",
     liveLink: "https://praehire.com"
   },
@@ -42,4 +42,4 @@ if ('IntersectionObserver' in window) {
   sections.forEach(s => s.classList.add('is-visible'));
 }
 
-document.querySelector('footer p').innerText = `© ${new Date().getFullYear()} Jerry Adedurin. B.Sc. Computer Science Graduate, Magna Cum Laude | Founder of Prae Technologies.`;
+document.querySelector('footer p').innerText = `© ${new Date().getFullYear()} Jerry Adedurin. B.Sc. Computer Science Graduate, Magna Cum Laude | Founder of Prae Autonomous Systems.`;
